@@ -1,0 +1,3 @@
+import happy from '../../assets/moods/happy.png';
+/* ... */
+<Image source={happy} style={{ width:64, height:64, borderRadius:32 }} />
